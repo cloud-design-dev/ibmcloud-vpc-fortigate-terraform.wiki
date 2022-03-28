@@ -1,5 +1,12 @@
 Welcome to the IBM Cloud VPC Fortigate VNF Lab wiki!
 
+This repository contains Terraform code to create a lab for testing the IBM Cloud Single VM Fortigate VNF offering.
+
+### Prerequisites 
+
+ - Terraform installed (for local deployment option)
+ - IBM Cloud API Key (for local deployment option)
+
 ## Variables
 
 List of required and optional variables for the lab environment:
