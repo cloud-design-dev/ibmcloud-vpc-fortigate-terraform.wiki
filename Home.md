@@ -2,6 +2,10 @@
 
 This repository contains Terraform code to create a lab for testing the IBM Cloud Single VM Fortigate VNF offering.
 
+## Overview
+
+Outline what will be deployed and how to test final deployment (aka show routing from VM1 to VM2 going through the VNF interface)
+
 ### Prerequisites 
 
  - Terraform installed (for local deployment option)
@@ -9,6 +13,7 @@ This repository contains Terraform code to create a lab for testing the IBM Clou
 
 ## Deploy with Terraform locally
 
+Run through the following steps to deploy the environment using a locally installed version of Terraform.
 
 ### 1. Clone project repository and target this branch
 
