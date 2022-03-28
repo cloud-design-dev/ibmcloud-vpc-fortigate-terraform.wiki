@@ -84,7 +84,7 @@ After the Workspace is created, you will need to set the required variables. See
 
 ![Set workspace variables](images/edit-vars.png)
 
-#### 3. Generate a Schematics workspace plan
+### 3. Generate a Schematics workspace plan
 
 Once you have all your variables set, you can generate a Workspace (Terraform) plan action. The plan action will determine what items need to be created, updated, or destroyed based upon the currently configured variables.
 
