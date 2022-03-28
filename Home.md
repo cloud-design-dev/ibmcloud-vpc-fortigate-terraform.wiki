@@ -63,6 +63,41 @@ vm2_private_ip_address = "10.243.1.5"
 vm2_subnet_collector_bucket = "ftg-vnf-v4-eu-de-vm2-subnet-flowlogs-collector-bucket"
 ```
 
+## Deploy with IBM Cloud Schematics 
+
+Click the following link to deploy the resources using the IBM Cloud Schematics platform: [:beginner: Deploy using IBM Cloud Schematics](https://cloud.ibm.com/schematics/workspaces/create?repository=https://github.com/cloud-design-dev/ibmcloud-vpc-fortigate-terraform/tree/existing-vpc&terraform_version=terraform_v1.0&workspace_name=fortigate-vnf-lab-workspace)
+
+### 1. Finish configuring Schematics workspace
+
+You will need to provide the following information to complete the creation of the Schematics Workspace:
+
+- (**Required**) Resource Group to be used for the Schematics workspace. This does not have to match the Resource Group used for the Fortigate lab resources.
+- (**Required**) Select Location where the Schematics Workspace actions will be executed. This does not have to match the Location where the Fortigate lab resources will be deployed.
+- (**Optional**) Tags that will be added to the Schematics Workspace.
+- (**Optional**) A description for the Schematics Workspaces.
+
+![](images/configure.png)
+
+### 2. Configure Schematics workspace variables
+
+After the Workspace is created, you will need to set the required variables. See [variables](#variables) listed above for available options.
+
+![Set workspace variables](images/edit-vars.png)
+
+#### 3. Generate a Schematics workspace plan
+
+Once you have all your variables set, you can generate a Workspace (Terraform) plan action. The plan action will determine what items need to be created, updated, or destroyed based upon the currently configured variables.
+
+![](images/generate-plan.png)
+
+### 4. Apply Schematics workspace plan
+
+If plan is successfully generated you can Apply the plan to deploy the lab resources.
+
+![](images/apply-plan.png)
+
+---
+
 ## Variables
 
 List of required and optional variables for the lab environment:
