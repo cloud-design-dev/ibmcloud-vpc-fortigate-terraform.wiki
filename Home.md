@@ -15,10 +15,10 @@ Outline what will be deployed and how to test final deployment (aka show routing
 
 Run through the following steps to deploy the environment using a locally installed version of Terraform.
 
-### 1. Clone project repository and target this branch
+### 1. Clone project repository 
 
 ```sh
-git clone -b existing-vpc https://github.com/cloud-design-dev/ibmcloud-vpc-fortigate-terraform.git
+git clone https://github.com/cloud-design-dev/ibmcloud-vpc-fortigate-terraform.git
 cd ibmcloud-vpc-fortigate-terraform
 ```
 
