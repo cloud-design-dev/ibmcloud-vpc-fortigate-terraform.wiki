@@ -1,4 +1,4 @@
-Welcome to the IBM Cloud VPC Fortigate VNF Lab wiki!
+# Welcome to the IBM Cloud VPC Fortigate VNF Lab wiki!
 
 This repository contains Terraform code to create a lab for testing the IBM Cloud Single VM Fortigate VNF offering.
 
@@ -6,6 +6,57 @@ This repository contains Terraform code to create a lab for testing the IBM Clou
 
  - Terraform installed (for local deployment option)
  - IBM Cloud API Key (for local deployment option)
+
+## Deploy with Terraform locally
+
+
+### 1. Clone project repository and target this branch
+
+```sh
+git clone -b existing-vpc https://github.com/cloud-design-dev/ibmcloud-vpc-fortigate-terraform.git
+cd ibmcloud-vpc-fortigate-terraform
+```
+
+### 2. Copy `terraform.tfvars.example` to `terraform.tfvars`
+
+```sh
+cp terraform.tfvars.example terraform.tfvars
+```
+
+### 3. Edit `terraform.tfvars` to match your environment. 
+
+See [variables](#variables) listed below for available options.
+
+### 4. Plan deployment
+
+Intitialize the terraform environment and generate a plan:
+
+```sh
+terraform init 
+terraform plan -out default.tfplan
+```
+
+### 5. Apply Terraform plan
+
+If your plan was generated successfully, you can apply it to deploy the lab resources.
+
+```sh
+terraform apply default.tfplan
+```
+
+After the resources are created, you should see (similar) terraform output with details about your environment:
+
+```shell
+fortigate_admin_password = "xxx-xxxxxx-xxxx-x-xxxxx"
+fortigate_admin_username = "admin"
+fortigate_port1_collector_bucket = "ftg-vnf-v4-eu-de-fortiage-port-1-flowlogs-collector-bucket"
+fortigate_port2_collector_bucket = "ftg-vnf-v4-eu-de-fortiage-port-2-flowlogs-collector-bucket"
+fortigate_vnf_public_ip = "149.x.x."
+vm1_private_ip_address = "10.243.1.4"
+vm1_subnet_collector_bucket = "ftg-vnf-v4-eu-de-vm1-subnet-flowlogs-collector-bucket"
+vm2_private_ip_address = "10.243.1.5"
+vm2_subnet_collector_bucket = "ftg-vnf-v4-eu-de-vm2-subnet-flowlogs-collector-bucket"
+```
 
 ## Variables
 
